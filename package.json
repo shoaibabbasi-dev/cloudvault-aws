@@ -1,0 +1,20 @@
+{
+  "name": "cloudvault",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CloudVault — Secure Cloud-Based File Storage System using AWS S3, PostgreSQL, Express, React & TypeScript",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test:backend": "npm --prefix backend test",
+    "db:generate": "npm --prefix backend run prisma:generate",
+    "db:migrate": "npm --prefix backend run prisma:migrate",
+    "db:push": "npm --prefix backend run prisma:push",
+    "db:seed": "npm --prefix backend run prisma:seed",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  }
+}
